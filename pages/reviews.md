@@ -9,10 +9,6 @@ last_updated: "2026-12-11"
 
 Estate cleanups, unattended death cleanup and crash scenes — here is what customers have said on Google.
 
-> We usually get 3 estimates on everything and this job was no exception. I was in an unusual situation whereas I am an Executor of an estate with no funds. I had asked all 3 companies if they would take a down payment then balance in full when the estate closes. 2 of the 3 companies contacted stated they would do this for us. Since I wanted to shop locally, I chose this company over the other. And I am glad I did! Not only did they work with me on payment options, the job they did on the clean up was phenomenal! They arrived on time, was professional and even cleaned a few items “not on the list”. We were pleasantly surprised by the attention to detail and all the hard work done. I would hire these guys again “in a heartbeat”. Thank you for a great job!
->
-> — Diana Meza, Estate cleanup (Google review, 5 stars)
-
 > Great communication and explained the next steps in a manner that were easy to understand. Not ideal situation...passing in a bed. but dealing with Bio Synergy Environmental LLC HAZMAT took some of the stress away. May a situation occur again i'll be giving them a call
 >
 > — Nathaniel Maddox, Unattended death cleanup (Google review, 5 stars)
